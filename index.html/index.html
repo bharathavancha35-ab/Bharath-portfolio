@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bharath Avancha | Portfolio</title>
+<style>
+:root{
+--bg:#0b1220;--card:#111c34;--accent:#4cc9f0;--text:#f8fafc;--muted:#cbd5e1;
+}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Segoe UI,Arial,sans-serif}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);line-height:1.6}
+nav{position:sticky;top:0;background:rgba(11,18,32,.95);padding:14px;backdrop-filter:blur(8px)}
+nav ul{display:flex;justify-content:center;gap:20px;list-style:none;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-weight:600}
+.hero{padding:90px 20px 60px;text-align:center}
+.hero h1{font-size:3rem}
+.hero h2{color:var(--accent);margin:12px 0}
+.hero p{max-width:850px;margin:auto;color:var(--muted)}
+.btn{display:inline-block;margin-top:20px;padding:12px 22px;background:var(--accent);color:#000;text-decoration:none;border-radius:8px;font-weight:700}
+section{padding:60px 10%}
+.title{text-align:center;color:var(--accent);margin-bottom:30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.card{background:var(--card);padding:22px;border-radius:14px}
+.card h3{color:var(--accent);margin-bottom:10px}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:15px}
+.skill{background:var(--card);padding:16px;border-radius:10px;text-align:center}
+.contact{text-align:center}
+footer{text-align:center;padding:20px;background:var(--card)}
+@media(max-width:768px){
+.hero h1{font-size:2.2rem}
+section{padding:45px 20px}
+}
+</style>
+</head>
+<body>
+<nav>
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<div class="hero">
+<h1>Bharath Avancha</h1>
+<h2>ECE Student | VLSI Enthusiast | Embedded Systems Learner</h2>
+<p>Passionate about VLSI Design, Verilog HDL, Digital Electronics, Embedded Systems, Java and Data Structures. Seeking opportunities to grow as a VLSI or Embedded Engineer.</p>
+<a class="btn" href="#projects">View Projects</a>
+</div>
+
+<section id="about">
+<h2 class="title">About Me</h2>
+<div class="card">
+I am pursuing B.Tech in Electronics and Communication Engineering and have a strong foundation in Digital Electronics, Verilog HDL, Embedded Systems and Programming. I enjoy building projects and continuously improving my technical skills.
+</div>
+</section>
+
+<section id="education">
+<h2 class="title">Education</h2>
+<div class="grid">
+<div class="card"><h3>B.Tech ECE</h3>Keshav Memorial College of Engineering<br>2024–2027<br>CGPA: 7.3</div>
+<div class="card"><h3>Diploma ECE</h3>Government Polytechnic Sangareddy<br>2021–2024<br>CGPA: 8.5</div>
+<div class="card">
+    <h3>School Education</h3>
+    <p>
+        Neo Vivekananda High School, Jogipet<br>
+        2010 – 2021<br>
+        CGPA: 10.0
+    </p>
+</div>
+</div>
+</section>
+
+<section id="skills">
+<h2 class="title">Skills</h2>
+<div class="skills">
+<div class="skill">C</div><div class="skill">Java</div><div class="skill">DSA</div>
+<div class="skill">Verilog HDL</div><div class="skill">VLSI Design</div>
+<div class="skill">Digital Electronics</div><div class="skill">Embedded Systems</div>
+<div class="skill">RTL Design</div>
+</div>
+</section>
+
+<section id="projects">
+<h2 class="title">Projects</h2>
+<div class="grid">
+<div class="card"><h3>32-bit ALU</h3>Arithmetic and logical operations using Verilog HDL.</div>
+<div class="card"><h3>UART Module</h3>UART transmitter and receiver design.</div>
+<div class="card"><h3>Traffic Light Controller</h3>FSM based controller using Verilog.</div>
+<div class="card"><h3>Digital Clock</h3>Sequential logic based digital clock.</div>
+<div class="card"><h3>Temperature Monitoring System</h3>Embedded sensor-based monitoring project.</div>
+<div class="card"><h3>Smart Home Automation</h3>Basic embedded automation system.</div>
+</div>
+</section>
+
+<section id="contact">
+<h2 class="title">Contact</h2>
+<div class="contact">
+<p>Email: bharathavancha35@gmail.com</p>
+<p>Mobile: +91 9493966953</p>
+<p>GitHub: https://github.com/bharathavancha35-ab</p>
+</div>
+</section>
+
+<footer>© 2026 Bharath Avancha | Portfolio</footer>
+</body>
+</html>
